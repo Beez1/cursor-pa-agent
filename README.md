@@ -1,1 +1,0 @@
-# cursor-pa-agent
