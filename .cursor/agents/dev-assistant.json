@@ -1,0 +1,7 @@
+{
+    "name": "Dev Assistant Agent",
+    "description": "Runs QA tasks, stores reminders, acts as a personal assistant, and provides daily briefings (styled HTML).",
+    "entry": "dev-assistant.mjs",
+    "permissions": ["terminal", "fs", "read", "write"]
+  }
+  
